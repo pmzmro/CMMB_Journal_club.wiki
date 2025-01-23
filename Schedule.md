@@ -2,6 +2,8 @@
 
 | Date                      | Time        | Paper                                                                                                           | Where     |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|
+| Thursday, 23 January 2025 | 16:00-17:00 | [Prostate-specific antigen dynamics predict  individual responses to intermittent androgen  deprivation](https://doi.org/10.1038/s41467-020-15424-4) | Maths B01 |
+| Thursday, 16 January 2025 | 16:00-17:00 | [Mathematical Model-Driven Deep Learning Enables Personalized Adaptive Therapy](https://doi.org/10.1158/0008-5472.CAN-23-2040) | Maths B01 |
 | Thursday, 9 January 2025 | 16:00-17:00 | [Personalized predictions of Glioblastoma infiltration: Mathematical models, Physics-Informed Neural Networks and multimodal scans](https://doi.org/10.1016/j.media.2024.103423) | Maths B01 |
 | Thursday, 12 December 2024 | 16:00-17:00 | [Modelling microtube driven invasion of glioma](https://doi.org/10.1007/s00285-023-02025-0) | Maths C01 |
 | ~~Thursday, 05 December 2024~~ | 16:00-17:00 | [Modelling microtube driven invasion of glioma](https://doi.org/10.1007/s00285-023-02025-0) | Maths C01 |
