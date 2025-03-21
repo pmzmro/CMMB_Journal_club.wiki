@@ -1,5 +1,12 @@
 | Date                      | Time        | Paper                                                                                                           | Where     | Repo Link |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|------|
+| Thursday, 20 March 2025 | 16:00-17:00 | [A mechanism-aware and multiomic machine-learning pipeline characterizes yeast cell growth](https://doi.org/10.1073/pnas.2002959117) | Maths B01 |
+| ~~Thursday, 13 March 2025~~ | 16:00-17:00 | Cancelled | Maths B01 |
+| Thursday, 6 March 2025 | 16:00-17:00 | [Survival Outcomes in Cancer Patients Predicted by a Partial EMT Gene Expression Scoring Metric](https://doi.org/10.1158/0008-5472.CAN-16-3521) | Maths B01 | [George2017](https://github.com/Harbour-N/CMMB_Journal_club/tree/main/George2017SurvivalOutcomes)|
+| Thursday, 20 February 2025 | 16:00-17:00 | [Machine learning-based prediction of glioma margin from 5-ALA induced PpIX fluorescence spectroscopy](https://doi.org/10.1038/s41598-020-58299-7) | Maths B01 |
+| Thursday, 13 February 2025 | 16:00-17:00 | [An evaluation of machine-learning for predicting phenotype: studies in yeast, rice, and wheat](https://doi.org/10.1007/s10994-019-05848-5) | Maths B01 |
+| Thursday, 6 February 2025 | 16:00-17:00 | [Identification of neutral tumor evolution across cancer types](https://doi.org/10.1038/ng.3489) | Maths B01 |
+| Thursday, 30 January 2025 | 16:00-17:00 | No paper / code review | Maths B01 |
 | Thursday, 23 January 2025 | 16:00-17:00 | [Prostate-specific antigen dynamics predict individual responses to intermittent androgen  deprivation](https://doi.org/10.1038/s41467-020-15424-4) | Maths B01 |
 | Thursday, 16 January 2025 | 16:00-17:00 | [Mathematical Model-Driven Deep Learning Enables Personalized Adaptive Therapy](https://doi.org/10.1158/0008-5472.CAN-23-2040) | Maths B01 | [Gallagher2024](https://github.com/Harbour-N/CMMB_Journal_club/tree/main/Gallagher_2024)|
 | Thursday, 9 January 2025 | 16:00-17:00 | [Personalized predictions of Glioblastoma infiltration: Mathematical models, Physics-Informed Neural Networks and multimodal scans](https://doi.org/10.1016/j.media.2024.103423) | Maths B01 | [Zhang2025](https://github.com/Harbour-N/CMMB_Journal_club/tree/main/Zhang2025)|
