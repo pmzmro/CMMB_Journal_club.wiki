@@ -1,5 +1,3 @@
-### Journal Club Schedule
-
 | Date                      | Time        | Paper                                                                                                           | Where     |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|
 | Thursday, 23 January 2025 | 16:00-17:00 | [Prostate-specific antigen dynamics predict  individual responses to intermittent androgen  deprivation](https://doi.org/10.1038/s41467-020-15424-4) | Maths B01 |
