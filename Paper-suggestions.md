@@ -3,3 +3,7 @@
 - Sun, Y., Wang, X., Zhang, D.Y. et al. Brain-wide neuronal circuit connectome of human glioblastoma. Nature (2025). https://doi.org/10.1038/s41586-025-08634-7
 
 - P Jonnalagedda, B Weinberg, T L Min, S Bhanu, B Bhanu. Computational modeling of tumor invasion from limited and diverse data in Glioblastoma. Computerized Medical Imaging and Graphics https://doi.org/10.1016/j.compmedimag.2024.102436
+
+- Shojaee, P., Weinholtz, E., Schaadt, N.S. et al. Biopsy location and tumor-associated macrophages in predicting malignant glioma recurrence using an in-silico model. npj Syst Biol Appl 11, 3 (2025). https://doi.org/10.1038/s41540-024-00478-7
+
+- D.Y. Ding, S. Li, B. Narasimhan, & R. Tibshirani,   Cooperative learning for multiview analysis, Proc. Natl. Acad. Sci. U.S.A. 119 (38) e2202113119, https://doi.org/10.1073/pnas.2202113119 (2022).
