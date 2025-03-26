@@ -7,3 +7,6 @@
 - Shojaee, P., Weinholtz, E., Schaadt, N.S. et al. Biopsy location and tumor-associated macrophages in predicting malignant glioma recurrence using an in-silico model. npj Syst Biol Appl 11, 3 (2025). https://doi.org/10.1038/s41540-024-00478-7
 
 - D.Y. Ding, S. Li, B. Narasimhan, & R. Tibshirani,   Cooperative learning for multiview analysis, Proc. Natl. Acad. Sci. U.S.A. 119 (38) e2202113119, https://doi.org/10.1073/pnas.2202113119 (2022).
+
+- Article Source: [Drug-induced resistance evolution necessitates less aggressive treatment](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009418)
+Kuosmanen T, Cairns J, Noble R, Beerenwinkel N, Mononen T, et al. (2021) Drug-induced resistance evolution necessitates less aggressive treatment. PLOS Computational Biology 17(9): e1009418. https://doi.org/10.1371/journal.pcbi.1009418
