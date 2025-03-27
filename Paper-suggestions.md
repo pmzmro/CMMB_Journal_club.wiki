@@ -21,3 +21,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Data driven model discovery and interpretation for CAR T-cell killing using sparse identification and latent variables. Brummer et al. Front. Immunol. , 15 May 2023  https://doi.org/10.3389/fimmu.2023.1115536
 
 - Interactions Between Ploidy and Resource Availability Shape Clonal Evolution in Glioblastoma Zuzanna Nowicka, et al. Cancer research 2025, https://doi.org/10.1158/0008-5472.CAN-24-0401
+
+- Malik, A.A., Nguyen, K.C., Nardini, J.T. et al. Mathematical modeling of multicellular tumor spheroids quantifies inter-patient and intra-tumor heterogeneity. npj Syst Biol Appl 11, 20 (2025). https://doi.org/10.1038/s41540-025-00492-3
