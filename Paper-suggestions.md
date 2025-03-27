@@ -19,3 +19,5 @@ Kuosmanen T, Cairns J, Noble R, Beerenwinkel N, Mononen T, et al. (2021) Drug-in
 Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural and practical identifiability of contrast transport models for DCE-MRI. PLOS Computational Biology 20(5): e1012106. https://doi.org/10.1371/journal.pcbi.1012106
 
 - Data driven model discovery and interpretation for CAR T-cell killing using sparse identification and latent variables. Brummer et al. Front. Immunol. , 15 May 2023  https://doi.org/10.3389/fimmu.2023.1115536
+
+- Interactions Between Ploidy and Resource Availability Shape Clonal Evolution in Glioblastoma Zuzanna Nowicka, et al. Cancer research 2025, https://doi.org/10.1158/0008-5472.CAN-24-0401
