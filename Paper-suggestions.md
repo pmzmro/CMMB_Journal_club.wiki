@@ -10,3 +10,5 @@
 
 - Article Source: [Drug-induced resistance evolution necessitates less aggressive treatment](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009418)
 Kuosmanen T, Cairns J, Noble R, Beerenwinkel N, Mononen T, et al. (2021) Drug-induced resistance evolution necessitates less aggressive treatment. PLOS Computational Biology 17(9): e1009418. https://doi.org/10.1371/journal.pcbi.1009418
+
+- Integrating Models to Quantify Environment-Mediated Drug Resistance, Noemi Picco;  Erik Sahai;  Philip K. Maini;  Alexander R.A. Anderson, Cancer Res (2017) 77 (19): 5409–5418. https://doi.org/10.1158/0008-5472.CAN-17-0835
