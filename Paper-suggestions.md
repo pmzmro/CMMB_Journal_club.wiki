@@ -17,3 +17,5 @@ Kuosmanen T, Cairns J, Noble R, Beerenwinkel N, Mononen T, et al. (2021) Drug-in
 
 - Article Source: [Structural and practical identifiability of contrast transport models for DCE-MRI](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012106)
 Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural and practical identifiability of contrast transport models for DCE-MRI. PLOS Computational Biology 20(5): e1012106. https://doi.org/10.1371/journal.pcbi.1012106
+
+- Data driven model discovery and interpretation for CAR T-cell killing using sparse identification and latent variables. Brummer et al. Front. Immunol. , 15 May 2023  https://doi.org/10.3389/fimmu.2023.1115536
