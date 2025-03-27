@@ -14,3 +14,6 @@ Kuosmanen T, Cairns J, Noble R, Beerenwinkel N, Mononen T, et al. (2021) Drug-in
 - Integrating Models to Quantify Environment-Mediated Drug Resistance, Noemi Picco;  Erik Sahai;  Philip K. Maini;  Alexander R.A. Anderson, Cancer Res (2017) 77 (19): 5409–5418. https://doi.org/10.1158/0008-5472.CAN-17-0835
 
 - Porthiyas, J., Nussey, D., Beauchemin, C.A.A. et al. Practical parameter identifiability and handling of censored data with Bayesian inference in mathematical tumour models. npj Syst Biol Appl 10, 89 (2024). https://doi.org/10.1038/s41540-024-00409-6
+
+- Article Source: [Structural and practical identifiability of contrast transport models for DCE-MRI](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012106)
+Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural and practical identifiability of contrast transport models for DCE-MRI. PLOS Computational Biology 20(5): e1012106. https://doi.org/10.1371/journal.pcbi.1012106
