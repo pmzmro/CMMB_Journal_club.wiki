@@ -1,6 +1,7 @@
 | Date                      | Time        | Paper                                                                                                           | Where     | Repo Link |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|------|
-| Thursday, 3 April 2025 | 16:00-17:00 | TBA | Maths B01 |
+| Thursday, 10 April 2025 | 16:00-17:00 | TBA| TBA |
+| Thursday, 3 April 2025 | 16:00-17:00 | [Knowledge-Infused Global-Local Data Fusion for Spatial Predictive Modeling in Precision Medicine](https://doi.org/10.1109/TASE.2021.3076117) | Maths B01 |
 | Thursday, 27 March 2025 | 16:00-17:00 | [Modeling critical dosing strategies for stromal-induced resistance to cancer therapy](https://doi.org/10.1038/s41540-025-00495-0) | Maths B01 |
 | Thursday, 20 March 2025 | 16:00-17:00 | [A mechanism-aware and multiomic machine-learning pipeline characterizes yeast cell growth](https://doi.org/10.1073/pnas.2002959117) | Maths B01 |
 | ~~Thursday, 13 March 2025~~ | 16:00-17:00 | Cancelled | Maths B01 |
