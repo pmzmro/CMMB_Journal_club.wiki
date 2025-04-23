@@ -23,3 +23,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Interactions Between Ploidy and Resource Availability Shape Clonal Evolution in Glioblastoma Zuzanna Nowicka, et al. Cancer research 2025, https://doi.org/10.1158/0008-5472.CAN-24-0401
 
 - Malik, A.A., Nguyen, K.C., Nardini, J.T. et al. Mathematical modeling of multicellular tumor spheroids quantifies inter-patient and intra-tumor heterogeneity. npj Syst Biol Appl 11, 20 (2025). https://doi.org/10.1038/s41540-025-00492-3
+
+- Storey and Jackson, ‘An Agent-Based Model of Combination Oncolytic Viral Therapy and Anti-PD-1 Immunotherapy Reveals the Importance of Spatial Location When Treating Glioblastoma’. https://doi.org/10.3390/cancers13215314
