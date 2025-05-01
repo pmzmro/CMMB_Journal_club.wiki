@@ -1,5 +1,7 @@
 | Date                      | Time        | Paper                                                                                                           | Where     | Repo Link |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|------|
+| Thursday, 1 May 2025 | 16:00-17:00 | [Mapping Causal Variants with Single-Nucleotide Resolution Reveals Biochemical Drivers of Phenotypic Change](https://doi.org/10.1016/j.cell.2017.12.015) | Maths B01  |
+| ~~Thursday, 24 April 2025~~ | 16:00-17:00 | NA| NA |
 | ~~Thursday, 17 April 2025~~ | 16:00-17:00 | Easter break| NA |
 | ~~Thursday, 10 April 2025~~ | 16:00-17:00 | Easter break| NA |
 | Thursday, 3 April 2025 | 16:00-17:00 | [Knowledge-Infused Global-Local Data Fusion for Spatial Predictive Modeling in Precision Medicine](https://doi.org/10.1109/TASE.2021.3076117) | Maths B01 |
