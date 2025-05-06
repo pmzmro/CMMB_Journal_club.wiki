@@ -27,3 +27,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Storey and Jackson, ‘An Agent-Based Model of Combination Oncolytic Viral Therapy and Anti-PD-1 Immunotherapy Reveals the Importance of Spatial Location When Treating Glioblastoma’. https://doi.org/10.3390/cancers13215314
 
 - Wang M, Scott JG, Vladimirsky A (2024) Threshold-awareness in adaptive cancer therapy. PLoS Comput Biol 20(6): e1012165. https://doi.org/10.1371/journal.pcbi.1012165
+
+- Wu X, McDermott M, MacLean AL (2025) Data-driven model discovery and model selection for noisy biological systems. PLOS Computational Biology 21(1): e1012762. https://doi.org/10.1371/journal.pcbi.1012762
