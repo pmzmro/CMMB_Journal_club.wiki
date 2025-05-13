@@ -29,3 +29,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Wang M, Scott JG, Vladimirsky A (2024) Threshold-awareness in adaptive cancer therapy. PLoS Comput Biol 20(6): e1012165. https://doi.org/10.1371/journal.pcbi.1012165
 
 - Wu X, McDermott M, MacLean AL (2025) Data-driven model discovery and model selection for noisy biological systems. PLOS Computational Biology 21(1): e1012762. https://doi.org/10.1371/journal.pcbi.1012762
+
+- Claus Lindbjerg Andersen, Jens Ledet Jensen, Torben Falck Ørntoft; Normalization of Real-Time Quantitative Reverse Transcription-PCR Data: A Model-Based Variance Estimation Approach to Identify Genes Suited for Normalization, Applied to Bladder and Colon Cancer Data Sets. Cancer Res 1 August 2004; 64 (15): 5245–5250. https://doi.org/10.1158/0008-5472.CAN-04-0496
