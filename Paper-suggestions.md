@@ -33,3 +33,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Claus Lindbjerg Andersen, Jens Ledet Jensen, Torben Falck Ørntoft; Normalization of Real-Time Quantitative Reverse Transcription-PCR Data: A Model-Based Variance Estimation Approach to Identify Genes Suited for Normalization, Applied to Bladder and Colon Cancer Data Sets. Cancer Res 1 August 2004; 64 (15): 5245–5250. https://doi.org/10.1158/0008-5472.CAN-04-0496
 
 - Sylvia K. Plevritis, Bronislava M. Sigal, Peter Salzman, Jarrett Rosenberg, Peter Glynn, Chapter 12: A Stochastic Simulation Model of U.S. Breast Cancer Mortality Trends From 1975 to 2000, JNCI Monographs, Volume 2006, Issue 36, 2006, Pages 86–95, https://doi.org/10.1093/jncimonographs/lgj012
+
+- Balcerak, M., Weidner, J., Karnakov, P. et al. Individualizing glioma radiotherapy planning by optimization of a data and physics-informed discrete loss. Nat Commun 16, 5982 (2025). https://doi.org/10.1038/s41467-025-60366-4
