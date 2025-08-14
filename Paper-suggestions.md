@@ -35,3 +35,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Balcerak, M., Weidner, J., Karnakov, P. et al. Individualizing glioma radiotherapy planning by optimization of a data and physics-informed discrete loss. Nat Commun 16, 5982 (2025). https://doi.org/10.1038/s41467-025-60366-4
 
 - Z. Zhu,H. Wang,T. Li,T. Huang,H. Yang,Z. Tao,Z. Tan,J. Zhou,S. Chen,M. Ye,Z. Zhang,F. Li,D. Liu,M. Wang,J. Lu,W. Zhang,X. Li,Q. Chen,Z. Jiang,[[...]](https://www.pnas.org/doi/10.1073/pnas.2500004122#) & B. Zhang,  OMT and tensor SVD–based deep learning model for segmentation and predicting genetic markers of glioma: A multicenter study, Proc. Natl. Acad. Sci. U.S.A. 122 (28) e2500004122, https://doi.org/10.1073/pnas.2500004122 (2025).
+
+- Zeming Liu et al. ,Multiscale mathematical model-informed reinforcement learning optimizes combination treatment scheduling in glioblastoma evolution.Sci. Adv.11,eadv3316(2025).DOI:[10.1126/sciadv.adv3316](https://doi.org/10.1126/sciadv.adv3316)
