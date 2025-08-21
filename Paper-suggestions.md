@@ -37,3 +37,5 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Z. Zhu,H. Wang,T. Li,T. Huang,H. Yang,Z. Tao,Z. Tan,J. Zhou,S. Chen,M. Ye,Z. Zhang,F. Li,D. Liu,M. Wang,J. Lu,W. Zhang,X. Li,Q. Chen,Z. Jiang,[[...]](https://www.pnas.org/doi/10.1073/pnas.2500004122#) & B. Zhang,  OMT and tensor SVD–based deep learning model for segmentation and predicting genetic markers of glioma: A multicenter study, Proc. Natl. Acad. Sci. U.S.A. 122 (28) e2500004122, https://doi.org/10.1073/pnas.2500004122 (2025).
 
 - Zeming Liu et al. ,Multiscale mathematical model-informed reinforcement learning optimizes combination treatment scheduling in glioblastoma evolution.Sci. Adv.11,eadv3316(2025).DOI:[10.1126/sciadv.adv3316](https://doi.org/10.1126/sciadv.adv3316)
+
+- Andreas G. Hadjigeorgiou, Constantinos Harkos, Aditya K. Mishra, Golnaz Morad, Sarah B. Johnson, Nadim J. Ajami, Jennifer A. Wargo, Lance L. Munn, Triantafyllos Stylianopoulos, Rakesh K. Jain; Mathematical Modeling and Association Analysis Decipher the Impact of the Gut Microbiome on Cancer Immunotherapy. Cancer Res 15 August 2025; 85 (16): 3139–3155. https://doi.org/10.1158/0008-5472.CAN-24-2232
