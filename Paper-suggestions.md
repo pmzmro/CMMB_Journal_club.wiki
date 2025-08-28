@@ -39,3 +39,7 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 - Zeming Liu et al. ,Multiscale mathematical model-informed reinforcement learning optimizes combination treatment scheduling in glioblastoma evolution.Sci. Adv.11,eadv3316(2025).DOI:[10.1126/sciadv.adv3316](https://doi.org/10.1126/sciadv.adv3316)
 
 - Andreas G. Hadjigeorgiou, Constantinos Harkos, Aditya K. Mishra, Golnaz Morad, Sarah B. Johnson, Nadim J. Ajami, Jennifer A. Wargo, Lance L. Munn, Triantafyllos Stylianopoulos, Rakesh K. Jain; Mathematical Modeling and Association Analysis Decipher the Impact of the Gut Microbiome on Cancer Immunotherapy. Cancer Res 15 August 2025; 85 (16): 3139–3155. https://doi.org/10.1158/0008-5472.CAN-24-2232
+
+- [Symmetric vs. Asymmetric Stem Cell Divisions: An Adaptation against Cancer?](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0076195)
+Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: An Adaptation against Cancer?. PLOS ONE 8(10): e76195. https://doi.org/10.1371/journal.pone.0076195
+
