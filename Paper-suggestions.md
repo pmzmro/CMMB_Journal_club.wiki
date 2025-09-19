@@ -1,3 +1,5 @@
+- Brown, E.E., Guy, A.A., Holroyd, N.A. et al. Physics-informed deep generative learning for quantitative assessment of the retina. Nat Commun 15, 6859 (2024). https://doi.org/10.1038/s41467-024-50911-y
+
 - Scott, J.G., Dhawan, A., Hjelmeland, A. et al. Recasting the Cancer Stem Cell Hypothesis: Unification Using a Continuum Model of Microenvironmental Forces. Curr Stem Cell Rep 5, 22–30 (2019). https://doi.org/10.1007/s40778-019-0153-0
 
 - Sun, Y., Wang, X., Zhang, D.Y. et al. Brain-wide neuronal circuit connectome of human glioblastoma. Nature (2025). https://doi.org/10.1038/s41586-025-08634-7
