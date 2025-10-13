@@ -24,8 +24,6 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 
 - Malik, A.A., Nguyen, K.C., Nardini, J.T. et al. Mathematical modeling of multicellular tumor spheroids quantifies inter-patient and intra-tumor heterogeneity. npj Syst Biol Appl 11, 20 (2025). https://doi.org/10.1038/s41540-025-00492-3
 
-- Storey and Jackson, ‘An Agent-Based Model of Combination Oncolytic Viral Therapy and Anti-PD-1 Immunotherapy Reveals the Importance of Spatial Location When Treating Glioblastoma’. https://doi.org/10.3390/cancers13215314
-
 - Wang M, Scott JG, Vladimirsky A (2024) Threshold-awareness in adaptive cancer therapy. PLoS Comput Biol 20(6): e1012165. https://doi.org/10.1371/journal.pcbi.1012165
 
 - Wu X, McDermott M, MacLean AL (2025) Data-driven model discovery and model selection for noisy biological systems. PLOS Computational Biology 21(1): e1012762. https://doi.org/10.1371/journal.pcbi.1012762
@@ -44,6 +42,4 @@ Conte M, Woodall RT, Gutova M, Chen BT, Shiroishi MS, et al. (2024) Structural a
 
 - [Symmetric vs. Asymmetric Stem Cell Divisions: An Adaptation against Cancer?](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0076195)
 Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: An Adaptation against Cancer?. PLOS ONE 8(10): e76195. https://doi.org/10.1371/journal.pone.0076195
-
-- Michor, F., Hughes, T., Iwasa, Y. et al. Dynamics of chronic myeloid leukaemia. Nature 435, 1267–1270 (2005). https://doi.org/10.1038/nature03669
 
