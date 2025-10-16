@@ -1,5 +1,6 @@
 | Date                      | Time        | Paper                                                                                                           | Where     | Repo Link |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|------|
+| Thursday, 16 October 2025 | 16:00-17:00 | [Individualizing glioma radiotherapy planning by optimization of a data and physics-informed discrete loss](https://doi.org/10.1038/s41467-025-60366-4) | Maths B01  | |
 | Thursday, 9 October 2025 | 16:00-17:00 | [Dynamics of chronic myeloid leukaemia](https://doi.org/10.1038/nature03669) | Maths B01  | [Michor_Dynamics_2005](https://github.com/Harbour-N/CMMB_Journal_club/tree/main/Michor_Dynamics_2005)|
 | Thursday, 7 August 2025 | 16:00-17:00 | [Computational modeling of tumor invasion from limited and diverse data in Glioblastoma](https://doi.org/10.1016/j.compmedimag.2024.102436) | Maths B01  |
 | Thursday, 31 July 2025 | 16:00-17:00 | [Spatiotemporal dynamics of tumor–CAR T-cell interaction following local administration in solid cancers](https://doi.org/10.1371/journal.pcbi.1013117) | Maths B01  |
