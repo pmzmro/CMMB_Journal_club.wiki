@@ -46,3 +46,5 @@ Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: A
 - Gunnarsson, E.B., Magnússon, B.V. & Foo, J. Optimal dosing of anti-cancer treatment under drug-induced plasticity. npj Syst Biol Appl 11, 98 (2025). https://doi.org/10.1038/s41540-025-00571-5
 
 - Chattopadhyay, S., Karlsson, J., Ferro, M. et al. Evolutionary unpredictability in cancer model systems. Sci Rep 15, 20334 (2025). https://doi.org/10.1038/s41598-025-07407-6
+
+- Gregory Buti, Ali Ajdari, Christopher P. Bridge, Gregory C. Sharp, Thomas Bortfeld, Diffusion tensor transformation for personalizing target volumes in radiation therapy, Medical Image Analysis, Volume 97, 2024, https://doi.org/10.1016/j.media.2024.103271.
