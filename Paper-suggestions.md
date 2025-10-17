@@ -52,3 +52,5 @@ Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: A
 - Hogea, C., Davatzikos, C. & Biros, G. An image-driven parameter estimation problem for a reaction–diffusion glioma growth model with mass effects. J. Math. Biol. 56, 793–825 (2008). https://doi.org/10.1007/s00285-007-0139-x
 
 - Zeming Liu et al. ,Multiscale mathematical model-informed reinforcement learning optimizes combination treatment scheduling in glioblastoma evolution.Sci. Adv.11,eadv3316(2025).DOI:[10.1126/sciadv.adv3316](https://doi.org/10.1126/sciadv.adv3316)
+
+- Nasim, Adam, et al. "A Spatially Resolved Mechanistic Growth Law for Cancer Drug Development Predicting Tumor Growing Fractions." Cancer Research Communications 2.8 (2022): 754-761. https://doi.org/10.1158/2767-9764.CRC-22-0032
