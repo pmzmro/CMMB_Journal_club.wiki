@@ -50,3 +50,5 @@ Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: A
 - Gregory Buti, Ali Ajdari, Christopher P. Bridge, Gregory C. Sharp, Thomas Bortfeld, Diffusion tensor transformation for personalizing target volumes in radiation therapy, Medical Image Analysis, Volume 97, 2024, https://doi.org/10.1016/j.media.2024.103271.
 
 - Hogea, C., Davatzikos, C. & Biros, G. An image-driven parameter estimation problem for a reaction–diffusion glioma growth model with mass effects. J. Math. Biol. 56, 793–825 (2008). https://doi.org/10.1007/s00285-007-0139-x
+
+- Zeming Liu et al. ,Multiscale mathematical model-informed reinforcement learning optimizes combination treatment scheduling in glioblastoma evolution.Sci. Adv.11,eadv3316(2025).DOI:[10.1126/sciadv.adv3316](https://doi.org/10.1126/sciadv.adv3316)
