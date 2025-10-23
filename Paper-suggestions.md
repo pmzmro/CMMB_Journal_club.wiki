@@ -54,3 +54,5 @@ Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: A
 - Zeming Liu et al. ,Multiscale mathematical model-informed reinforcement learning optimizes combination treatment scheduling in glioblastoma evolution.Sci. Adv.11,eadv3316(2025).DOI:[10.1126/sciadv.adv3316](https://doi.org/10.1126/sciadv.adv3316)
 
 - Nasim, Adam, et al. "A Spatially Resolved Mechanistic Growth Law for Cancer Drug Development Predicting Tumor Growing Fractions." Cancer Research Communications 2.8 (2022): 754-761. https://doi.org/10.1158/2767-9764.CRC-22-0032
+
+- Neufeld Z, von Witt W, Lakatos D, Wang J, Hegedus B, et al. (2017) The role of Allee effect in modelling post resection recurrence of glioblastoma. PLOS Computational Biology 13(11): e1005818. https://doi.org/10.1371/journal.pcbi.1005818
