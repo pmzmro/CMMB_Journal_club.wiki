@@ -56,3 +56,7 @@ Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: A
 - Nasim, Adam, et al. "A Spatially Resolved Mechanistic Growth Law for Cancer Drug Development Predicting Tumor Growing Fractions." Cancer Research Communications 2.8 (2022): 754-761. https://doi.org/10.1158/2767-9764.CRC-22-0032
 
 - Neufeld Z, von Witt W, Lakatos D, Wang J, Hegedus B, et al. (2017) The role of Allee effect in modelling post resection recurrence of glioblastoma. PLOS Computational Biology 13(11): e1005818. https://doi.org/10.1371/journal.pcbi.1005818
+
+- Patient-calibrated agent-based modelling of ductal carcinoma in situ (DCIS): From microscopic measurements to macroscopic predictions of clinical progression. Paul Macklin
+, Mary E. Edgerto, Alastair M. Thompson, Vittorio Cristini. Journal of Theoretical Biology
+ Volume 301, 21 May 2012, Pages 122-140. https://doi.org/10.1016/j.jtbi.2012.02.002 
