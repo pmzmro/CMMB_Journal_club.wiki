@@ -60,3 +60,8 @@ Shahriyari L, Komarova NL (2013) Symmetric vs. Asymmetric Stem Cell Divisions: A
 - Patient-calibrated agent-based modelling of ductal carcinoma in situ (DCIS): From microscopic measurements to macroscopic predictions of clinical progression. Paul Macklin
 , Mary E. Edgerto, Alastair M. Thompson, Vittorio Cristini. Journal of Theoretical Biology
  Volume 301, 21 May 2012, Pages 122-140. https://doi.org/10.1016/j.jtbi.2012.02.002 
+
+- Jesús J. Bosque, Jordan Martínez, José García Otero, Guim Aguadé-Gorgorió, Javier E. Sanchez-Galan, Juan Belmonte-Beitia,
+Mathematical model of tumor-macrophage dynamics in glioma to advance myeloid-targeted therapies, Computers in Biology and Medicine, Volume 196, Part C, 2025, https://doi.org/10.1016/j.compbiomed.2025.110909.
+
+- Thiessen, R., Conte, M., Stepien, T.L. et al. Go-or-grow models in biology: a monster on a leash. J. Math. Biol. 91, 58 (2025). https://doi.org/10.1007/s00285-025-02243-8
