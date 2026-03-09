@@ -1,5 +1,7 @@
 | Date                      | Time        | Paper                                                                                                           | Where     | Repo Link |
 |---------------------------|-------------|-----------------------------------------------------------------------------------------------------------------|-----------|------|
+| Thursday, 12 Mar 2026 | 16:00-17:00 | [In order for the light to shine so brightly, the darkness must be present—why do cancers fluoresce with 5-aminolaevulinic acid?](https://doi.org/10.1038/s41416-019-0516-4) | Maths B01  | 
+| Thursday, 5 Mar 2026 | 16:00-17:00 | [Simulating PDGF-Driven Glioma Growth and Invasion in an Anatomically Accurate Brain Domain](https://doi.org/10.1007/s11538-017-0312-3) | Maths B01  | 
 | Thursday, 12 Feb 2026 | 16:00-17:00 | [A mathematical framework for modelling 3D cell motility: applications to glioblastoma cell migration](https://academic.oup.com/imammb/article/38/3/333/6311226) | Maths C01  | 
 | Thursday, 5 Feb 2026 | 16:00-17:00 | [A deep convolutional neural network approach for predicting phenotypes from genotypes](https://doi.org/10.1007/s00425-018-2976-9) | Maths C01  | 
 | Thursday, 22 Jan 2026 | 16:00-17:00 | [Mathematical Modeling of PDGF-Driven Glioblastoma Reveals Optimized Radiation Dosing Schedules](https://www.cell.com/cell/fulltext/S0092-8674(13)01598-5) | Maths C01  | 
