@@ -21,6 +21,7 @@
 
 <details>
 <summary>2025 Schedule</summary>
+
 | Date | Time | Paper | Where | Repo Link |
 |------|------|-------|-------|-----------|
 | Thursday, 11 December 2025 | 16:00-17:00 | [Discriminating Survival Outcomes in Patients with Glioblastoma Using a Simulation-Based, Patient-Specific Response Metric](https://doi.org/10.1371/journal.pone.0051951) | Maths B01  | 
@@ -54,6 +55,7 @@
 
 <details>
 <summary>2024 Schedule</summary>
+
 | Date | Time | Paper | Where | Repo Link |
 |------|------|-------|-------|-----------|
 | Thursday, 12 December 2024 | 16:00-17:00 | [Modelling microtube driven invasion of glioma](https://doi.org/10.1007/s00285-023-02025-0) | Maths C01 | [Hillen2023](https://github.com/Harbour-N/CMMB_Journal_club/tree/main/Hillen2023)|
