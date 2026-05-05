@@ -3,6 +3,8 @@
 
 | Date | Time | Paper | Where | Repo Link |
 |------|------|-------|-------|-----------|
+| Thursday, ?? ??? 2026 |  | [Applying a patient-specific bio-mathematical model of glioma growth to
+develop virtual [18F]-FMISO-PET images](https://doi.org/10.1093/imammb/dqr002) | | |
 | Thursday, ?? June 2026 | 16:00-17:00 | [Genome modelling and design across all domains of life with Evo 2](https://doi.org/10.1038/s41586-026-10176-5) | | |
 | Thursday, 14 May 2026 |  | ? | | |
 | Thursday, 7 May 2026 |  | week off | | |
