@@ -1,3 +1,5 @@
+- [Chanoch-Myers, R., Hara, T., Greenwald, A.C. et al. A blueprint for local and distal invasion programs in glioblastoma. Nat Commun 17, 4079 (2026).](https://doi.org/10.1038/s41467-026-70470-8)
+
 - Brown, E.E., Guy, A.A., Holroyd, N.A. et al. Physics-informed deep generative learning for quantitative assessment of the retina. Nat Commun 15, 6859 (2024). https://doi.org/10.1038/s41467-024-50911-y
 
 - Scott, J.G., Dhawan, A., Hjelmeland, A. et al. Recasting the Cancer Stem Cell Hypothesis: Unification Using a Continuum Model of Microenvironmental Forces. Curr Stem Cell Rep 5, 22–30 (2019). https://doi.org/10.1007/s40778-019-0153-0
