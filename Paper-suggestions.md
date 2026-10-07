@@ -1,4 +1,6 @@
-- [Chanoch-Myers, R., Hara, T., Greenwald, A.C. et al. A blueprint for local and distal invasion programs in glioblastoma. Nat Commun 17, 4079 (2026).](https://doi.org/10.1038/s41467-026-70470-8)
+- [Vallatos et al. Marginal diffusion slope as a prognostic imaging biomarker of infiltrating phenotype in glioblastoma; A cancer imaging biomarker roadmap study. _Neuro-Oncology Advances_ **8**(1) (2026)](https://academic.oup.com/noa/article/8/1/vdag028/8489051)
+
+- [Chanoch-Myers, R., Hara, T., Greenwald, A.C. et al. A blueprint for local and distal invasion programs in glioblastoma. _Nat Commun_ 17, 4079 (2026).](https://doi.org/10.1038/s41467-026-70470-8)
 
 - Brown, E.E., Guy, A.A., Holroyd, N.A. et al. Physics-informed deep generative learning for quantitative assessment of the retina. Nat Commun 15, 6859 (2024). https://doi.org/10.1038/s41467-024-50911-y
 
