@@ -1,12 +1,21 @@
 <details open>
+<summary>2027 Schedule</summary>
+
+| Date | Time | Paper | Where | Repo Link |
+|------|------|-------|-------|-----------|
+| Thursday, ?? ??? 2027 |  | [Applying a patient-specific bio-mathematical model of glioma growth to develop virtual [18F]-FMISO-PET images](https://doi.org/10.1093/imammb/dqr002) | | |
+| Thursday, ?? ??? 2027 | 16:00-17:00 | [Genome modelling and design across all domains of life with Evo 2](https://doi.org/10.1038/s41586-026-10176-5) | | |
+
+</details>
+
+<details open>
 <summary>2026 Schedule</summary>
 
 | Date | Time | Paper | Where | Repo Link |
 |------|------|-------|-------|-----------|
-| Thursday, ?? ??? 2026 |  | [Applying a patient-specific bio-mathematical model of glioma growth to develop virtual [18F]-FMISO-PET images](https://doi.org/10.1093/imammb/dqr002) | | |
+| Thursday, ?? ??? 2026 | 16:00-17:00 | [Applying a patient-specific bio-mathematical model of glioma growth to develop virtual [18F]-FMISO-PET images](https://doi.org/10.1093/imammb/dqr002) | | |
 | Thursday, ?? June 2026 | 16:00-17:00 | [Genome modelling and design across all domains of life with Evo 2](https://doi.org/10.1038/s41586-026-10176-5) | | |
-| Thursday, 14 May 2026 |  | ? | | |
-| Thursday, 7 May 2026 |  | week off | | |
+| Thursday, 3 Dec 2026 |  | [Quantification of spatial and phenotypic heterogeneity in an agent-based model of tumour-macrophage interactions](https://doi.org/10.1371/journal.pcbi.1010994) | | || Thursday, 7 May 2026 |  | week off | | |
 | Thursday, 30 Apr 2026 |  | week off | | |
 | Thursday, 23 Apr 2026 | 16:00-17:00 | [High-Grade Glioma Treatment Response Monitoring Biomarkers: A Position Statement on the Evidence Supporting the Use of Advanced MRI Techniques in the Clinic, and the Latest Bench-to-Bedside Developments. Part 1: Perfusion and Diffusion Techniques](https://doi.org/10.3389/fonc.2022.810263) | Maths B01  | |
 | Thursday, 16 Apr 2026 | 16:00-17:00 | 1D, 2D and 3D coding for the PIR model | Maths B01  |  |
